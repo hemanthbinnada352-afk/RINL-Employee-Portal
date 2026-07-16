@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leave Application | RINL Employee Portal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="navbar" id="app-navbar"></div>
+  <div class="sidebar" id="app-sidebar"></div>
+  <div class="main-content">
+    <div class="container">
+      <div class="page-card">
+        <h2>Leave Application Portal</h2>
+        <p>Apply for leave and review your leave history with status updates.</p>
+      </div>
+
+      <div class="page-card">
+        <h3>Apply for Leave</h3>
+        <div id="leave-error" class="error-message hidden"></div>
+        <form id="leave-form">
+          <label>Leave Type</label>
+          <select id="leaveType" class="form-select">
+            <option value="">Select leave type</option>
+            <option value="Casual Leave">Casual Leave</option>
+            <option value="Sick Leave">Sick Leave</option>
+            <option value="Earned Leave">Earned Leave</option>
+            <option value="Other">Other</option>
+          </select>
+          <label>From Date</label>
+          <input id="fromDate" class="form-control" type="date" />
+          <label>To Date</label>
+          <input id="toDate" class="form-control" type="date" />
+          <label>Reason</label>
+          <textarea id="leaveReason" class="form-control" rows="4"></textarea>
+          <button class="btn btn-primary">Submit Leave Request</button>
+        </form>
+      </div>
+
+      <div class="page-card">
+        <h3>Leave History</h3>
+        <table class="table" id="leave-table">
+          <thead>
+            <tr>
+              <th>Type</th>
+              <th>Duration</th>
+              <th>Reason</th>
+              <th>Status</th>
+              <th>Submitted</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/leave.js"></script>
+</body>
+</html>

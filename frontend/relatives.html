@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relative Details | RINL Employee Portal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="navbar" id="app-navbar"></div>
+  <div class="sidebar" id="app-sidebar"></div>
+  <div class="main-content">
+    <div class="container">
+      <div class="page-card">
+        <h2>Relative Details</h2>
+        <p>Manage your family or dependent records and upload proof documents.</p>
+      </div>
+
+      <div class="page-card">
+        <h3>Add / Update Relative</h3>
+        <div id="relatives-error" class="error-message hidden"></div>
+        <form id="relative-form">
+          <input type="hidden" id="relative-id" />
+          <label>Relation Type</label>
+          <input id="relationType" class="form-control" placeholder="Father, Mother, Spouse" />
+          <label>Name</label>
+          <input id="relativeName" class="form-control" placeholder="Relative name" />
+          <label>Age</label>
+          <input id="relativeAge" class="form-control" type="number" min="1" />
+          <label>Proof Document</label>
+          <input id="proofDocument" class="form-control" type="file" />
+          <button class="btn btn-primary" id="save-relative">Save Relative</button>
+        </form>
+      </div>
+
+      <div class="page-card">
+        <h3>Your Relative Records</h3>
+        <table class="table" id="relatives-table">
+          <thead>
+            <tr>
+              <th>Relation</th>
+              <th>Name</th>
+              <th>Age</th>
+              <th>Proof</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/relatives.js"></script>
+</body>
+</html>

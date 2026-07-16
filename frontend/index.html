@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RINL Employee Login</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="login-wrap">
+    <div class="login-card">
+      <h1>Employee Login</h1>
+      <p>Enter your employee ID and password to access your dashboard.</p>
+
+      <div id="error-message" class="error-message hidden"></div>
+
+      <div>
+        <label for="employeeId">Employee ID</label>
+        <input id="employeeId" class="form-control" type="text" placeholder="e.g. 100001" maxlength="6" />
+      </div>
+      <div>
+        <label for="password">Password</label>
+        <input id="password" class="form-control" type="password" placeholder="Enter your password" />
+      </div>
+      <button id="login-btn" class="btn btn-primary">Login</button>
+    </div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

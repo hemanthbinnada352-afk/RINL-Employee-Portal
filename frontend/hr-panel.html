@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR Approval Panel | RINL Employee Portal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="navbar" id="app-navbar"></div>
+  <div class="sidebar" id="app-sidebar"></div>
+  <div class="main-content">
+    <div class="container">
+      <div class="page-card">
+        <h2>HR Approval Panel</h2>
+        <p>Review and process employee HR applications and profile update requests.</p>
+      </div>
+
+      <div class="card-grid" id="hr-stats"></div>
+
+      <div class="page-card" id="create-user-section">
+        <h3>Create New User</h3>
+        <div id="create-user-message" class="alert" style="display:none;"></div>
+        <form id="create-user-form">
+          <div class="form-group">
+            <label for="newUserId">Employee ID</label>
+            <input type="text" id="newUserId" required />
+          </div>
+          <div class="form-group">
+            <label for="newUserName">Name</label>
+            <input type="text" id="newUserName" required />
+          </div>
+          <div class="form-group">
+            <label for="newUserDepartment">Department</label>
+            <input type="text" id="newUserDepartment" required />
+          </div>
+          <div class="form-group">
+            <label for="newUserDesignation">Designation</label>
+            <input type="text" id="newUserDesignation" required />
+          </div>
+          <div class="form-group">
+            <label for="newUserEmail">Email</label>
+            <input type="email" id="newUserEmail" required />
+          </div>
+          <div class="form-group">
+            <label for="newUserPassword">Password</label>
+            <input type="password" id="newUserPassword" required />
+          </div>
+          <div class="form-group">
+            <label for="newUserRole">Role</label>
+            <select id="newUserRole">
+              <option value="employee">Employee</option>
+              <option value="hr">HR</option>
+              <option value="hradmin">HR Admin</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Create User</button>
+        </form>
+      </div>
+
+      <div class="page-card">
+        <h3>HR Applications</h3>
+        <table class="table" id="hr-approval-table">
+          <thead>
+            <tr>
+              <th>Employee</th>
+              <th>Type</th>
+              <th>Description</th>
+              <th>Status</th>
+              <th>Document</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="page-card">
+        <h3>Profile Update Requests</h3>
+        <table class="table" id="profile-approval-table">
+          <thead>
+            <tr>
+              <th>Employee</th>
+              <th>Requested Changes</th>
+              <th>Status</th>
+              <th>Remarks</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="page-card">
+        <h3>Leave Requests</h3>
+        <table class="table" id="leave-approval-table">
+          <thead>
+            <tr>
+              <th>Employee</th>
+              <th>Type</th>
+              <th>Dates</th>
+              <th>Reason</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/hr-panel.js"></script>
+</body>
+</html>

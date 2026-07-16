@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Update Profile | RINL Employee Portal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="navbar" id="app-navbar"></div>
+  <div class="sidebar" id="app-sidebar"></div>
+  <div class="main-content">
+    <div class="container">
+      <div class="page-card">
+        <h2>Profile Update Request</h2>
+        <p>Request updates to your profile information. HR will review and approve changes.</p>
+      </div>
+
+      <div class="page-card">
+        <div id="profile-error" class="error-message hidden"></div>
+        <form id="profile-form">
+          <label>Name</label>
+          <input id="profileName" class="form-control" placeholder="Employee name" />
+          <label>Department</label>
+          <input id="profileDepartment" class="form-control" placeholder="Department" />
+          <label>Designation</label>
+          <input id="profileDesignation" class="form-control" placeholder="Designation" />
+          <label>Email</label>
+          <input id="profileEmail" class="form-control" type="email" placeholder="Email address" />
+          <label>Address</label>
+          <input id="profileAddress" class="form-control" placeholder="Address" />
+          <button class="btn btn-primary">Submit Update Request</button>
+        </form>
+      </div>
+
+      <div class="page-card">
+        <h3>Profile Update Requests</h3>
+        <table class="table" id="profile-table">
+          <thead>
+            <tr>
+              <th>Requested Changes</th>
+              <th>Status</th>
+              <th>Remarks</th>
+              <th>Submitted</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/update-profile.js"></script>
+</body>
+</html>
