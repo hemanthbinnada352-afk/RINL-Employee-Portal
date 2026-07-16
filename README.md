@@ -1,3 +1,5 @@
+# RINL-Employee-Portal
+this is my first project reg employee portal 
 # RINL Employee Dashboard
 
 Professional employee portal built with HTML, CSS, JavaScript, Node.js, Express.js, and MongoDB.
